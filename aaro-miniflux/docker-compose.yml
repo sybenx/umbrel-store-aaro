@@ -10,7 +10,7 @@ services:
 
   # Image tags are bumped by .github/workflows/miniflux.yml when Miniflux releases.
   web:
-    image: miniflux/miniflux:2.3.5@sha256:8fd6c3c434ecc3d4083306f83e03c0bb74c632e0f8378da5ead7e1773b0b89c9
+    image: miniflux/miniflux:2.3.6@sha256:80e9be0525e4aa9f73af94eeead7aa95bbbde719539ca0622ff9c344c6c7e4bf
     restart: on-failure
     depends_on:
       - db
@@ -23,7 +23,7 @@ services:
       POLLING_FREQUENCY: "30"
 
   db:
-    image: postgres:17@sha256:87c8b42f423b45d5247e6aa8fdb2e7762fec164c68a50fe3eb07e7bfcaf4dbcf
+    image: postgres:17@sha256:97fb53376be3e4fb1a8a61421daa69dcc3bf2fa39bda3259f5245f9a455af1a9
     restart: on-failure
     stop_grace_period: 1m
     environment:

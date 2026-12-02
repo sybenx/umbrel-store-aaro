@@ -2,7 +2,7 @@ manifestVersion: 1
 id: aaro-miniflux
 category: social
 name: Miniflux
-version: "2.3.5"
+version: "2.3.6"
 tagline: A fast, simple feed reader
 icon: https://raw.githubusercontent.com/miniflux/v2/main/internal/ui/static/bin/icon-512.png
 description: >-
@@ -14,7 +14,7 @@ description: >-
   This app follows Miniflux releases on its own: a new version shows up here as an update
   a couple of days after Miniflux ships it.
 releaseNotes: >-
-  Miniflux 2.3.5. Full notes: https://github.com/miniflux/v2/releases/tag/2.3.5
+  Miniflux 2.3.6. Full notes: https://github.com/miniflux/v2/releases/tag/2.3.6
 developer: Frédéric Guillot
 website: https://miniflux.app
 dependencies: []
