@@ -1,0 +1,28 @@
+version: "3.7"
+
+services:
+  app_proxy:
+    environment:
+      APP_HOST: aaro-photo-books_web_1
+      APP_PORT: 3000
+      # People sign in with their own Immich account, so the Umbrel login is not added.
+      PROXY_AUTH_ADD: "false"
+
+  web:
+    image: ghcr.io/sybenx/immich-photo-books:0.2.0@sha256:6233649fc1f690c1e702bca1e27b04b136427c9565ec360162e299b5b4c9ace6
+    user: "1000:1000"
+    restart: on-failure
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      # Immich's server container on the shared Umbrel network.
+      IMMICH_URL: http://immich_server_1:2283
+      DATA_DIR: /data
+      PORT: "3000"
+    volumes:
+      - ${APP_DATA_DIR}/data:/data

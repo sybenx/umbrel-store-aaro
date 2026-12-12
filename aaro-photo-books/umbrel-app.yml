@@ -1,0 +1,33 @@
+manifestVersion: 1
+id: aaro-photo-books
+category: media
+name: Photo Books
+version: "0.2.0"
+tagline: Printed photo books from your Immich photos
+icon: https://raw.githubusercontent.com/sybenx/umbrel-store-aaro/master/assets/aaro-photo-books.svg
+description: >-
+  Make a printed photo book the way Google Photos does. Pick an album, a person and a
+  date range, or a few days from your timeline, and a book is laid out in seconds: the
+  best photos, oldest to newest, one per page, with repeats and very dark shots left out.
+
+
+  Everyone signs in with their own Immich email and password and sees their own photos
+  and books. Books are saved as you go.
+
+
+  Editing pages and exporting a print-ready PDF are still to come.
+releaseNotes: >-
+  First version: make a book from an album, a person, or photos you pick.
+developer: sybenx
+website: https://github.com/sybenx/immich-photo-books
+dependencies:
+  - immich
+repo: https://github.com/sybenx/immich-photo-books
+support: https://github.com/sybenx/immich-photo-books/issues
+port: 7500
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: sybenx
+submission: https://github.com/sybenx/umbrel-store-aaro
