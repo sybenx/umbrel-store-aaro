@@ -5,7 +5,9 @@ set -euo pipefail
 APP=aaro-miniflux
 MIN_AGE_DAYS=${MIN_AGE_DAYS:-2}
 
-release=$(curl -fsSL https://api.github.com/repos/miniflux/v2/releases/latest)
+auth=()
+[[ -n ${GH_TOKEN:-} ]] && auth=(-H "Authorization: Bearer $GH_TOKEN")
+release=$(curl -fsSL ${auth[@]+"${auth[@]}"} https://api.github.com/repos/miniflux/v2/releases/latest)
 ver=$(jq -r .tag_name <<<"$release")
 published=$(jq -r .published_at <<<"$release")
 [[ $ver =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "unexpected tag $ver"; exit 1; }

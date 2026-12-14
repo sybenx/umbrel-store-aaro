@@ -14,6 +14,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: bump
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: .github/scripts/bump-miniflux.sh
       - if: steps.bump.outputs.bumped
         run: |
